@@ -5,9 +5,11 @@
 
 ### Features
 **The following is the list of commands Bonky is able to execute successfully**
-###  * Tell date/time.
+### * Tell date/time.
 ### * Tell you a joke.
 ### * Get information about a person/celebrity.
 ### * Answer to most of the basic informal/friendly commands like "Who are you?" or "Where do you live?"
 ### * Play a specific song/music on youtube.
+### * Search the web about any specific person, place or object.
+### * Open browser or any other application
 ### _Note-The following are the commands currently implemented in Bonky but for adding more, the sky is the limit._ 
